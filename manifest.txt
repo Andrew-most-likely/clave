@@ -24,10 +24,10 @@ repo dosfstools 4.2-5
 repo edk2-ovmf 202608-1
 repo exfatprogs 1.4.5-1
 repo eza 0.23.5-2
-repo fastfetch 2.71.0-1
+repo fastfetch 2.72.0-1
 repo ffmpeg 2:9.1-2
 repo file-roller 44.8-1
-repo firefox 161.0-1
+repo firefox 161.0-2
 repo flatpak 1:1.18.6-1
 repo fzf 0.75.0-1
 repo gcc 16.2.1+r23+gd564253eb6c8-1
@@ -65,7 +65,7 @@ repo libadwaita 1:1.10.0-1
 repo libnotify 0.8.9-1
 repo librsvg 2:2.63.4-1
 repo libvirt 1:12.9.0-1
-repo linux-hardened 7.3.6.hardened1-1
+repo linux-hardened 7.3.6.hardened1-2
 repo loupe 51.2-1
 repo lynis 3.1.7-1
 repo man-db 2.13.3-1
@@ -104,7 +104,7 @@ repo qt6-wayland 6.12.1-1
 repo qt6ct 0.11-10
 repo quickshell 0.3.2-1
 repo ripgrep 16.0.0-1
-repo rofi 2.1.1-1
+repo rofi 2.1.2-1
 repo rofi-calc 2.5.1-1
 repo rofi-emoji 4.1.0-3
 repo sassc 3.6.2-5
